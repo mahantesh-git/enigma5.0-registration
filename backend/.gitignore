@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build / test output
+coverage/
+dist/
+build/
+.nyc_output/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Runtime / generated backend data
+data/*.xlsx
+backups/
+tmp/
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini

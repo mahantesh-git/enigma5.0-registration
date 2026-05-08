@@ -1,0 +1,8 @@
+{
+  "event_id": 1,
+  "team_name": "DemoTeam",
+  "students": [
+    {"name": "Demo User", "email": "demoexpress563@gmail.com", "phone": "6666666661"},
+    {"name": "Buddy User", "email": "buddy@test.com", "phone": "6666666662"}
+  ]
+}
